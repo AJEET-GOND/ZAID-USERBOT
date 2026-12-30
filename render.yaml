@@ -9,6 +9,10 @@ services:
     healthCheckPath: /
     autoDeploy: false
     envVars:
+      - key: API_ID
+        sync: false
+      - key: API_HASH
+        sync: false
       - key: SUDO_USERS
         sync: false
       - key: BOT_TOKEN
@@ -18,6 +22,8 @@ services:
       - key: STRING_SESSION1
         sync: false
       - key: MONGO_URL
+        sync: false
+      - key: LOG_GROUP
         sync: false
       - key: REPO_URL
         value: https://github.com/AJEET-GOND/ZAID-USERBOT
