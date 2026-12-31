@@ -22,8 +22,8 @@ else:
         f"├• **υρтιмє**: `{str(datetime.now() - START_TIME).split('.')[0]}`\n"
         f"├• **ρутнσи**: `{python_version()}`\n"
         f"├• **ρуяσgяαм**: `{__version__}`\n"
-        f"├• **ѕυρρσят**: [Click](t.me/TheSupportChat)\n"
-        f"├• **¢нαииєℓ**: [Click](t.me/TheUpdatesChannel)\n"
+        f"├• **ѕυρρσят**: [Click](https://t.me/ajeet_support)\n"
+        f"├• **¢нαииєℓ**: [Click](https://t.me/ajeet_bots)\n"
         f"└• **яєρσ**: [Click](https://GitHub.com/itz-zaid/Zaid-Userbot)"        
     )
 
