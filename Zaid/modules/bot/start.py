@@ -9,17 +9,26 @@ from pyrogram import *
 from pyrogram.types import * 
 
 PHONE_NUMBER_TEXT = (
-    "✘ Heya My Master👋!\n\n✘ I'm Your Assistant?\n\n‣ I can help you to host Your Left Clients.\n\n‣ Repo: github.com/Itz-Zaid/Zaid-Userbot \n\n‣ This specially for Buzzy People's(lazy)\n\n‣ Now /clone {send your PyroGram String Session}"
+    "╭━━━『 💚 AJEET USERBOT 💚 』━━━╮\n\n"
+    "🌟 HEY , MASTER! 👑\n\n"
+    "🔥 Ready to experience Telegram automation like never before?\n\n"
+    "🤖 Your smart companion is here to make things effortless!\n\n"
+    "⚡ Fast • Smart • Powerful • Reliable\n\n"
+    "🚀 LET'S GET STARTED!\n"
+    '➥ "/clone" to begin your journey.\n'
+    "🔐 Send your Pyrogram String Session.\n\n"
+    "💚 Sit back, relax & let the bot do the work!\n\n"
+    "╰━━━━『 ⚡ POWERED BY @Ajeet_bots ⚡ 』━━━━╯"
 )
 
 @app.on_message(filters.user(OWNER_ID) & filters.command("start"))
 async def hello(client: app, message):
     buttons = [
            [
-                InlineKeyboardButton("✘ ᴜᴘᴅᴀᴛᴇꜱ ᴄʜᴀɴɴᴇʟ", url="t.me/TheUpdatesChannel"),
+                InlineKeyboardButton("✘ ᴜᴘᴅᴀᴛᴇꜱ ᴄʜᴀɴɴᴇʟ", url="https://t.me/ajeet_bots"),
             ],
             [
-                InlineKeyboardButton("✘ ꜱᴜᴘᴘᴏʀᴛ ɢʀᴏᴜᴘ", url="t.me/TheSupportChat"),
+                InlineKeyboardButton("✘ ꜱᴜᴘᴘᴏʀᴛ ɢʀᴏᴜᴘ", url="https://t.me/ajeet_support"),
             ],
             ]
     reply_markup = InlineKeyboardMarkup(buttons)
