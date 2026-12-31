@@ -8,7 +8,7 @@ api = Api(app)
 
 class Greeting(Resource):
     def get(self):
-        return "Zaid Userbot is Up & Running!"
+        return "✘ ᴀᴊᴇᴇᴛ υѕєявσт ✘ is Up & Running!"
 
 
 api.add_resource(Greeting, "/")

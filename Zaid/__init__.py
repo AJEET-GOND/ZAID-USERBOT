@@ -16,13 +16,13 @@ aiosession = None
 if API_ID:
    API_ID = API_ID
 else:
-   print("WARNING: API ID NOT FOUND USING ZAID API ⚡")
+   print("WARNING: API ID NOT FOUND USING ᴀᴊᴇᴇᴛ API ⚡")
    API_ID = "6435225"
 
 if API_HASH:
    API_HASH = API_HASH
 else:
-   print("WARNING: API HASH NOT FOUND USING ZAID API ⚡")   
+   print("WARNING: API HASH NOT FOUND USING ᴀᴊᴇᴇᴛ API ⚡")   
    API_HASH = "4e984ea35f854762dcde906dce426c2d"
 
 if not BOT_TOKEN:
